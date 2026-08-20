@@ -27,6 +27,7 @@ html {
     --clr-gray-200: #f9fafb;
     --clr-invalid: #f44343;
     --clr-focus: #2978e5;
+    --logo-font-size: 5rem;
 }
 
 body {
@@ -43,6 +44,12 @@ body {
     background: url("images/wild_leaves.jpeg");
     background-size:cover;
     width: var(--banner-width);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
 }
 
 .content {
@@ -52,18 +59,18 @@ body {
 
 .logo {
     background: rgba(0, 0, 0, 0.5);
-    color: white;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 100px;
+    margin-top: 150px;
     font-family: 'Norse';
-    font-size: 3rem;
+    font-size: var(--logo-font-size);
     padding: 15px 0;
+    width: 100%;
 }
 
 .logo img {
-    height: 100px;
+    height: 1.5em;
 }
 
 /* ------ Content ----- */
@@ -153,6 +160,18 @@ input, button {
 .submit-section span {
     color: var(--clr-green);
     font-weight: bold;
+}
+
+.caption-container {
+    font-size: 0.8em;
+    padding: 15px;
+
+}
+.caption-container a {
+    appearance: none;
+    text-decoration:underline;
+    color: inherit;
+
 }
 
 
