@@ -1,0 +1,160 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norse-Bold.woff2') format('woff2'),
+        url('fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+    margin:0;
+    padding:0;
+}
+
+:root {
+    --banner-width: 35%;
+    --content-width: clamp(0%,100% - var(--banner-width),100%); 
+    --clr-green: #596D48;
+    --clr-gray-900: #1f2937;
+    --clr-gray-300: #b6b4b4;
+    --clr-gray-250: #E5E7EB;
+    --clr-gray-200: #f9fafb;
+    --clr-invalid: #f44343;
+    --clr-focus: #2978e5;
+}
+
+body {
+    display:flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 150vh;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* ------ Banner ------ */
+
+.banner {
+    background: url("images/wild_leaves.jpeg");
+    background-size:cover;
+    width: var(--banner-width);
+}
+
+.content {
+    width: var(--content-width);
+    background-color: var(--clr-gray-200);
+}
+
+.logo {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    font-family: 'Norse';
+    font-size: 3rem;
+    padding: 15px 0;
+}
+
+.logo img {
+    height: 100px;
+}
+
+/* ------ Content ----- */
+
+.form {
+    display: flex;
+    flex-flow: row wrap;
+    width: 65%;
+    gap: 10%;
+    font-size: 0.8rem;
+}
+
+.form > div {
+    width:40%;
+    margin-bottom: 15px;
+}
+
+.form label {
+    display: block;
+    font-size: 0.5rem;
+    font-weight:700;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    outline: 1px var(--clr-gray-250) solid;
+    border-radius: 5px;
+}
+
+.content header {
+    padding-top:100px;
+}
+
+header p {
+    margin-bottom: 1.5em;
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.content > * {
+    padding: 20px 40px;
+}
+
+.form-section {
+    background-color: white;
+    box-shadow: 0 2px 5px var(--clr-gray-300);
+    color: var(--clr-gray-900);
+}
+
+h1 {
+    font-size: 1.3rem;
+    margin-bottom: 1em;
+}
+
+input:user-invalid {
+    outline-color: var(--clr-invalid);
+}
+
+
+input:focus,input:focus-visible {
+    outline-color: var(--clr-focus);
+    box-shadow: 2px 2px 3px var(---clr-gray-300);
+}
+
+.submit-section button {
+    border: none;
+    background: var(--clr-green);
+    padding: 10px 30px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+input, button {
+    font: inherit;
+}
+
+
+.submit-section span {
+    color: var(--clr-green);
+    font-weight: bold;
+}
+
+
+
+
